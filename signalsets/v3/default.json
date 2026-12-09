@@ -189,7 +189,7 @@
     {"id": "SANTAFE_FLI_VOL_THIRDGEN",         "path": "Fuel",       "fmt": {"bix": 32, "len": 8, "max": 127.5, "div": 2,    "unit": "liters" }, "name": "Fuel level",      "suggestedMetric": "fuelTankLevel"},
     {"id": "SANTAFE_CLUSTER_VOLTAGE_THIRDGEN", "path": "Electrical", "fmt": {"bix": 40, "len": 8, "max": 18,    "div": 12.8, "unit": "volts"  }, "name": "Cluster voltage", "suggestedMetric": "starterBatteryVoltage"}
   ]},
-{ "hdr": "7D1", "rax": "7D9", "cmd": {"21": "01"}, "freq": 0.25, "dbgfilter": { "to": 2012, "years": [2015, 2016, 2017], "from": 2019 },
+{ "hdr": "7D1", "rax": "7D9", "cmd": {"21": "01"}, "freq": 0.25, "filter": { "to": 2018, "from": 2023 }, "dbgfilter": { "to": 2012, "years": [2015, 2016, 2017] },
   "signals": [
     {"id": "SANTAFE_FL_VSS", "path": "Movement", "fmt": {"bix": 88,  "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"},
     {"id": "SANTAFE_FR_VSS", "path": "Movement", "fmt": {"bix": 96,  "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"},
