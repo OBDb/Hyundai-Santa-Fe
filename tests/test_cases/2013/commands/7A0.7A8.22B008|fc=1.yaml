@@ -10,3 +10,8 @@ test_cases:
   response: |-
     7A8100B62B0080802F0
     7A82103000010000000
+- expected_values:
+    SANTAFE_BRAKE_SW: 0
+  response: |-
+    7A8100B62B0080802F0
+    7A82103000080000000
